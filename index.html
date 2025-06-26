@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Syntax Tree Playground</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>Syntax Tree Playground</h1>
+    <p>Parse arithmetic expressions into AST structures, evaluate them, and inspect traversal orders.</p>
+  </header>
+
+  <main>
+    <section class="panel input">
+      <h2>Expression Lab</h2>
+      <label>Expression
+        <textarea id="expr" rows="5">(7 + 3) * (4 - 1) / 2 + 9</textarea>
+      </label>
+      <div class="actions">
+        <button id="parseBtn">Parse + Evaluate</button>
+        <button id="sampleBtn">Load Sample</button>
+      </div>
+      <article class="stats">
+        <p>Result: <strong id="result">-</strong></p>
+        <p>Nodes: <strong id="nodes">0</strong></p>
+        <p>Depth: <strong id="depth">0</strong></p>
+      </article>
+      <h3>Traversals</h3>
+      <p><strong>Prefix:</strong> <span id="pre"></span></p>
+      <p><strong>Infix:</strong> <span id="in"></span></p>
+      <p><strong>Postfix:</strong> <span id="post"></span></p>
+    </section>
+
+    <section class="panel tree">
+      <h2>AST Viewer</h2>
+      <canvas id="ast" width="840" height="520"></canvas>
+      <p id="error" class="error"></p>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
