@@ -10,3 +10,5 @@ A compiler-style frontend project that tokenizes and parses arithmetic expressio
 
 ## Run
 Open `index.html` in a modern browser.
+
+Reviewability probe PR opened on 2026-02-27 for formal code review activity.
